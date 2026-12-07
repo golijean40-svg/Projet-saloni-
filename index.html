@@ -10108,7 +10108,7 @@ function _genererContratInner(c){
   if(hasAdminGarant){
     y=tableRow("Administrateur :",nomCompletCreateur+" (pseudo: "+creePar+")",y,false);
   }
-  y=tableRow("Adresse :",ent.adresseEntreprise||"Adjame St Michel, Lot 611, Abidjan",y,!hasAdminGarant);
+  y=tableRow("Adresse :",isMoto?"4044 avenue M'Batto, Bouake a Bingerville":(ent.adresseEntreprise||"Adjame St Michel, Lot 611, Abidjan"),y,!hasAdminGarant);
   y+=3;
   // Locataire
   if(isMoto){setFont(8.5,'bold',17,17,17);doc.text("LE LOCATAIRE (Chauffeur)",ml,y+4);}
